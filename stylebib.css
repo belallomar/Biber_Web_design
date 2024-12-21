@@ -1,0 +1,185 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0b1f33;
+}
+/* style.css */
+.home {
+    display: flex;
+    height: 10vh; 
+}
+
+.im {
+    flex: 1; 
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    
+}
+.ho{
+    display: flex;
+}
+.gif{
+    padding: 20px;
+    height: 900px;
+    width: 40%;
+    /* margin-left: auto; */
+}
+.gif img{
+    width: 100%;
+    height: 90%;
+    margin-left: 30px;
+}
+.text{
+    height: 400px;
+    width: 90%;
+    margin-left: 200px;
+    margin-top: 30px;
+    line-height: 1.5;
+}
+.sho{
+    height: 40px;
+    background-color: rgb(24, 34, 171);
+    border-radius: 10%;
+    margin-left: 45%;
+    margin-right: 45%;
+}
+.sho1{
+    height: 40px;
+    background-color: rgb(24, 34, 171);
+    border-radius: 10%;
+    margin-left: 45%;
+    margin-right: 45%;
+    
+}
+.sho1 h2{
+    padding-top: 5px;
+    padding-left: 10px;
+    margin-top: 15px;
+
+}
+
+.sho h2{
+    padding-top: 5px;
+    padding-left: 48px;
+    margin-top: 15px;
+
+}
+.im img {
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+img {
+    width: 200px;
+    height: auto; 
+  }
+header {
+    background-color: #000faf;
+    color: #fff;
+    
+}
+
+nav ul {
+    
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #303d58;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav li
+ a:hover {
+    background-color: #111;
+
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.bike-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.bike {
+    width: 200px;
+    height: 300px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin: 20px;
+    justify-content: space-between;
+    text-align: center;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    border-radius: 30px;
+}a
+
+.bike img {
+    width: 100%;
+    height: 50%;
+}
+
+.bike a {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+.bike a:hover {
+    background-color: #0056b3;
+}
+
+.bike-details {
+    text-align: center;
+}
+
+.bike-details img {
+    max-width: 400px;
+    height: auto;
+    margin-bottom: 20px;
+}
+.about{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+.about img{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -10%);
+    padding: 30px;
+}
+.about figure{
+    position: absolute;
+    left: 20%;
+    transform: translate(-10%, 950%);
+}
+
+
+
