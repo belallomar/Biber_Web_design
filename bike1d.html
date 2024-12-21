@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bike Details</title>
+    <link rel="stylesheet" href="bik.css">
+</head>
+<body>
+    <a class="back" href="biber.html">Back to Main Page</a>
+    <br><br><br><br>
+    <div class="bike">
+        <h1 id="bike-name">Bike Details</h1>
+        <img id="bike-image" src="bike1.jpeg" alt="Bike Image">
+        <p id="bike-description">Loading bike details...</p>
+        <ul id="bike-features">
+            <li>Loading features...</li>
+        </ul>
+        <p id="bike-price">Price: Loading...</p>
+    </div>
+
+    <button class="bac"id="add-to-cart">Add to Cart</button>
+
+    <script>
+        function getQueryParam(param) {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(param);
+        }
+
+        const bikeIndex = getQueryParam('bikeIndex');
+
+        let selectedBike = {}; 
+
+        fetch('bikes.json')
+            .then(response => response.json())
+            .then(data => {
+   
+                const bike = data[bikeIndex];
+                selectedBike = bike; 
+
+                document.getElementById('bike-name').textContent = bike.name;
+                document.getElementById('bike-image').src = `/photos/bike${parseInt(bikeIndex) + 1}.jpeg`;
+                document.getElementById('bike-image').alt = bike.name;
+                document.getElementById('bike-description').textContent = bike.description;
+                document.getElementById('bike-features').innerHTML = `
+                    <li>${bike.feature_1}</li>
+                    <li>${bike.feature_2}</li>
+                    <li>${bike.feature_3}</li>
+                `;
+                document.getElementById('bike-price').textContent = `Price: $${bike.price}`;
+            })
+            .catch(error => console.error('Error fetching bike data:', error));
+
+    
+        document.getElementById('add-to-cart').addEventListener('click', () => {
+
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+  
+            cart.push(selectedBike);
+
+            localStorage.setItem('cart', JSON.stringify(cart));
+
+ 
+            alert(`${selectedBike.name} has been added to your cart!`);
+        });
+    </script>
+</body>
+</html>

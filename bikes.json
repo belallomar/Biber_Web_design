@@ -1,0 +1,162 @@
+[
+    {
+        "name": "Trinx M100",
+        "description": "This is a high-performance electric bike with great durability and speed.",
+        "feature_1": "Lightweight aluminum frame",
+        "feature_2": "500W motor",
+        "feature_3": "Hydraulic disc brakes",
+        "price": 1200
+    },
+    {
+        "name": "Giant Talon",
+        "description": "A versatile mountain bike designed for all terrains.",
+        "feature_1": "27.5-inch wheels",
+        "feature_2": "Shimano drivetrain",
+        "feature_3": "Suspension fork",
+        "price": 950
+    },
+    {
+        "name": "Turbo Vado",
+        "description": "A premium electric bike for commuting and leisure rides.",
+        "feature_1": "Integrated battery",
+        "feature_2": "Custom-tuned motor",
+        "feature_3": "Comfortable upright geometry",
+        "price": 3200
+    },
+    {
+        "name": "Trek Marlin 7",
+        "description": "A high-quality mountain bike for adventurers.",
+        "feature_1": "Hydraulic disc brakes",
+        "feature_2": "100mm travel fork",
+        "feature_3": "Internal cable routing",
+        "price": 1200
+    },
+    {
+        "name": "Cannondale Trail",
+        "description": "An entry-level bike with excellent features for new riders.",
+        "feature_1": "SmartForm C3 alloy frame",
+        "feature_2": "Wide-range gearing",
+        "feature_3": "Kenda tires",
+        "price": 800
+    },
+    {
+        "name": "Scott Aspect",
+        "description": "A reliable and affordable mountain bike.",
+        "feature_1": "Suspension fork with lockout",
+        "feature_2": "Disc brakes",
+        "feature_3": "21-speed drivetrain",
+        "price": 750
+    },
+    {
+        "name": "Merida Sixty",
+        "description": "An advanced e-bike for mountain biking enthusiasts.",
+        "feature_1": "Full suspension",
+        "feature_2": "EP8 drive unit",
+        "feature_3": "Carbon main frame",
+        "price": 5200
+    },
+    {
+        "name": "Reaction Hybrid",
+        "description": "A high-performance hybrid e-bike for multiple terrains.",
+        "feature_1": "Bosch drive system",
+        "feature_2": "29-inch wheels",
+        "feature_3": "120mm suspension fork",
+        "price": 4100
+    },
+    {
+        "name": "Norco Storm 4",
+        "description": "A great bike for casual and beginner riders.",
+        "feature_1": "Aluminum hardtail frame",
+        "feature_2": "Suspension fork",
+        "feature_3": "Hydraulic disc brakes",
+        "price": 700
+    },
+    {
+        "name": "Kona Blast",
+        "description": "A trail bike with excellent climbing and descending capabilities.",
+        "feature_1": "Shimano Deore drivetrain",
+        "feature_2": "RockShox fork",
+        "feature_3": "Tubeless-ready wheels",
+        "price": 1300
+    },
+    {
+        "name": "Santa Cruz",
+        "description": "A customizable hardtail for various terrains.",
+        "feature_1": "Carbon frame option",
+        "feature_2": "Adjustable geometry",
+        "feature_3": "Versatile wheel compatibility",
+        "price": 2400
+    },
+    {
+        "name": "Alpenchallenge",
+        "description": "A stylish and efficient electric commuter bike.",
+        "feature_1": "Carbon frame",
+        "feature_2": "Integrated lights",
+        "feature_3": "Powerful motor system",
+        "price": 3700
+    },
+    {
+        "name": "Yeti SB130",
+        "description": "A versatile trail bike for serious riders.",
+        "feature_1": "Switch Infinity suspension",
+        "feature_2": "Carbon frame",
+        "feature_3": "29-inch wheels",
+        "price": 6400
+    },
+    {
+        "name": "Pivot Shuttle",
+        "description": "A lightweight e-bike for trail adventures.",
+        "feature_1": "Carbon frame",
+        "feature_2": "Shimano EP8 motor",
+        "feature_3": "Fox suspension",
+        "price": 8900
+    },
+    {
+        "name": "Marin Rift Zone",
+        "description": "An efficient and fun trail bike.",
+        "feature_1": "120mm rear travel",
+        "feature_2": "MultiTrac suspension",
+        "feature_3": "Dropper post",
+        "price": 2000
+    },
+    {
+        "name": "Rad Power",
+        "description": "An affordable and versatile utility e-bike.",
+        "feature_1": "750W motor",
+        "feature_2": "Integrated rear rack",
+        "feature_3": "Customizable accessories",
+        "price": 1400
+    },
+    {
+        "name": "Haibike XDURO",
+        "description": "A high-end electric mountain bike for extreme trails.",
+        "feature_1": "Bosch Performance CX motor",
+        "feature_2": "Full suspension",
+        "feature_3": "Wide tires for grip",
+        "price": 6200
+    },
+    {
+        "name": "Canyon Spectral",
+        "description": "A top-notch trail bike for adventurous riders.",
+        "feature_1": "Carbon or aluminum frame",
+        "feature_2": "29-inch wheels",
+        "feature_3": "Adjustable geometry",
+        "price": 3100
+    },
+    {
+        "name": "Rockrider ST 540",
+        "description": "A budget-friendly mountain bike for beginners.",
+        "feature_1": "Double disc brakes",
+        "feature_2": "24-speed drivetrain",
+        "feature_3": "Lightweight frame",
+        "price": 500
+    },
+    {
+        "name": "Ribble Hybrid AL",
+        "description": "A lightweight and stylish electric hybrid bike.",
+        "feature_1": "Ebikemotion X35 system",
+        "feature_2": "Flat handlebars",
+        "feature_3": "Multiple accessory mounts",
+        "price": 2200
+    }
+]
